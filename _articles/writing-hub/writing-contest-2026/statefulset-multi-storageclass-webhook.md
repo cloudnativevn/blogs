@@ -4,7 +4,7 @@ title: "StatefulSet Storage HA: Assign a Different StorageClass to Each Pod with
 date: 2026-04-27
 author: "Vinh Bui Hoang"
 tags: [writing-contest-2026-term1, kubernetes, statefulset, storage, mutating-webhook, ha]
-excerpt: "StatefulSet only allows one storageClassName for all pods - meaning all PVCs land on the same storage pool. We used a Mutating Admission Webhook to assign a different StorageClass per pod at PVC creation time."
+excerpt: "StatefulSet only allows one storageClassName for all pods. In on-premise and private cloud environments — Ceph, NetApp, or CSI drivers that expose each backend pool as a separate StorageClass — all PVCs end up on the same pool. We used a Mutating Admission Webhook to assign a different StorageClass per pod at PVC creation time."
 ---
 
 ## 1. The Problem: One StatefulSet, One StorageClass, One Pool
